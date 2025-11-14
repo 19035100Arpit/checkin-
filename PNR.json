@@ -1,0 +1,1106 @@
+{
+  "data": {
+    "selfServiceMoveAvailable": false,
+    "bookingKey": "NDQ4NzgxMTI0IVFRUTZZRiFmYWxzZQ--",
+    "recordLocator": "QQQ6YF",
+    "currencyCode": "INR",
+    "systemCode": null,
+    "groupName": null,
+    "locators": {
+      "numericRecordLocator": "333333301411",
+      "parentRecordLocator": null,
+      "parentId": 0,
+      "recordLocators": []
+    },
+    "info": {
+      "status": 2,
+      "paidStatus": 1,
+      "priceStatus": 2,
+      "profileStatus": 1,
+      "bookingType": null,
+      "channelType": 6,
+      "bookedDate": "2025-11-13T06:31:41.533Z",
+      "createdDate": "2025-11-13T06:31:41.533Z",
+      "expirationDate": "2025-12-09T09:15:00Z",
+      "modifiedDate": "2025-11-13T06:32:26.61Z",
+      "modifiedAgentId": 16697399,
+      "createdAgentId": 16697399,
+      "owningCarrierCode": "6E",
+      "changeAllowed": true,
+      "createdUserKey": "MTY2OTczOTk-",
+      "modifiedUserKey": "MTY2OTczOTk-"
+    },
+    "sales": {
+      "created": {
+        "agentCode": "WebAnonSkyplus",
+        "domainCode": "WW2",
+        "locationCode": "WWW",
+        "organizationCode": "6E"
+      },
+      "source": {
+        "isoCountryCode": null,
+        "sourceSystemCode": null,
+        "agentCode": "WebAnonSkyplus",
+        "domainCode": "WW2",
+        "locationCode": "WWW",
+        "organizationCode": "6E"
+      },
+      "modified": null
+    },
+    "typeOfSale": {
+      "residentCountry": "IN",
+      "promotionCode": null,
+      "fareTypes": []
+    },
+    "hold": null,
+    "breakdown": {
+      "balanceDue": 0.0,
+      "pointsBalanceDue": 0.0,
+      "authorizedBalanceDue": 0.0,
+      "totalAmount": 20924.0,
+      "totalPoints": 0.0,
+      "totalToCollect": 20924.0,
+      "totalPointsToCollect": 0.0,
+      "totalCharged": 20924.0,
+      "passengerTotals": {
+        "services": null,
+        "specialServices": null,
+        "seats": {
+          "total": null,
+          "taxes": null,
+          "adjustments": null,
+          "charges": [
+            {
+              "amount": 0.0,
+              "code": "SNXT",
+              "detail": "DEL-BOM",
+              "type": 6,
+              "collectType": 0,
+              "currencyCode": "INR",
+              "foreignCurrencyCode": "INR",
+              "foreignAmount": 0.0,
+              "ticketCode": "NXT"
+            },
+            {
+              "amount": 0.0,
+              "code": "SEAT",
+              "detail": "BOM-GOI",
+              "type": 6,
+              "collectType": 0,
+              "currencyCode": "INR",
+              "foreignCurrencyCode": "INR",
+              "foreignAmount": 0.0,
+              "ticketCode": "FEE"
+            }
+          ]
+        },
+        "upgrades": null,
+        "spoilage": null,
+        "nameChanges": null,
+        "convenience": null,
+        "infant": null,
+        "totalCost": 20924.0
+      },
+      "passengers": {
+        "MCFBRFQ-": {
+          "passengerKey": "MCFBRFQ-",
+          "services": null,
+          "specialServices": null,
+          "seats": {
+            "total": null,
+            "taxes": null,
+            "adjustments": null,
+            "charges": [
+              {
+                "amount": 0.0,
+                "code": "SNXT",
+                "detail": "DEL-BOM",
+                "type": 6,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 0.0,
+                "ticketCode": "NXT"
+              },
+              {
+                "amount": 0.0,
+                "code": "SEAT",
+                "detail": "BOM-GOI",
+                "type": 6,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 0.0,
+                "ticketCode": "FEE"
+              }
+            ]
+          },
+          "upgrades": null,
+          "spoilage": null,
+          "nameChanges": null,
+          "convenience": null,
+          "infant": null,
+          "totalCost": 20924.0
+        }
+      },
+      "journeyTotals": {
+        "totalAmount": 17253.0,
+        "totalPoints": 0.0,
+        "totalTax": 3671.0,
+        "totalDiscount": 0.0
+      },
+      "journeys": {
+        "NkV_NjAyMn4gfn5ERUx_MTIvMDgvMjAyNSAxNDo0NX5CT01_MTIvMDgvMjAyNSAxNzowNX5_XjZFfjUwMjh_IH5_Qk9NfjEyLzA4LzIwMjUgMjI6MTV_R09JfjEyLzA4LzIwMjUgMjM6MjV_fg--": {
+          "journeyKey": "NkV_NjAyMn4gfn5ERUx_MTIvMDgvMjAyNSAxNDo0NX5CT01_MTIvMDgvMjAyNSAxNzowNX5_XjZFfjUwMjh_IH5_Qk9NfjEyLzA4LzIwMjUgMjI6MTV_R09JfjEyLzA4LzIwMjUgMjM6MjV_fg--",
+          "totalAmount": 17253.0,
+          "totalPoints": 0.0,
+          "totalTax": 3671.0,
+          "totalDiscount": 0.0
+        }
+      },
+      "addOnTotals": {
+        "car": null,
+        "hotel": null,
+        "activities": null
+      }
+    },
+    "receivedBy": {
+      "receivedBy": null,
+      "latestReceivedBy": null,
+      "receivedReference": null,
+      "latestReceivedReference": null,
+      "referralCode": null
+    },
+    "contacts": {
+      "P": {
+        "contactTypeCode": "P",
+        "phoneNumbers": [
+          {
+            "type": 0,
+            "number": "91*"
+          },
+          {
+            "type": 1,
+            "number": "91*6387133369"
+          }
+        ],
+        "cultureCode": null,
+        "address": null,
+        "emailAddress": "tripathikiot@gmail.com",
+        "customerNumber": null,
+        "sourceOrganization": null,
+        "distributionOption": 2,
+        "notificationPreference": 1,
+        "companyName": null,
+        "name": {
+          "first": "Arpit",
+          "middle": null,
+          "last": "Tripathi",
+          "title": "MR",
+          "suffix": null
+        }
+      }
+    },
+    "passengers": {
+      "MCFBRFQ-": {
+        "passengerKey": "MCFBRFQ-",
+        "passengerAlternateKey": "NjU0NjM1NzMw",
+        "customerNumber": null,
+        "fees": [
+          {
+            "type": 9,
+            "ssrCode": null,
+            "ssrNumber": 0,
+            "paymentNumber": 0,
+            "isConfirmed": true,
+            "isConfirming": false,
+            "isConfirmingExternal": false,
+            "code": "SNXT",
+            "detail": null,
+            "passengerFeeKey": "MCEwITk-",
+            "override": false,
+            "flightReference": "20251208 6E6022 DELBOM",
+            "note": null,
+            "createdDate": "2025-11-13T06:31:41.533Z",
+            "isProtected": false,
+            "serviceCharges": [
+              {
+                "amount": 0.0,
+                "code": "SNXT",
+                "detail": "DEL-BOM",
+                "type": 6,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 0.0,
+                "ticketCode": "NXT"
+              }
+            ]
+          },
+          {
+            "type": 9,
+            "ssrCode": null,
+            "ssrNumber": 0,
+            "paymentNumber": 0,
+            "isConfirmed": true,
+            "isConfirming": false,
+            "isConfirmingExternal": false,
+            "code": "SEAT",
+            "detail": null,
+            "passengerFeeKey": "MCExITk-",
+            "override": false,
+            "flightReference": "20251208 6E5028 BOMGOI",
+            "note": null,
+            "createdDate": "2025-11-13T06:31:41.533Z",
+            "isProtected": false,
+            "serviceCharges": [
+              {
+                "amount": 0.0,
+                "code": "SEAT",
+                "detail": "BOM-GOI",
+                "type": 6,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 0.0,
+                "ticketCode": "FEE"
+              }
+            ]
+          }
+        ],
+        "name": {
+          "first": "Arpit",
+          "middle": null,
+          "last": "Tripathi",
+          "title": "MR",
+          "suffix": null
+        },
+        "passengerTypeCode": "ADT",
+        "discountCode": null,
+        "bags": [],
+        "program": null,
+        "infant": null,
+        "info": {
+          "nationality": null,
+          "residentCountry": null,
+          "gender": 1,
+          "dateOfBirth": "2001-06-20T00:00:00",
+          "familyNumber": null
+        },
+        "travelDocuments": [
+          {
+            "passengerTravelDocumentKey": "T0FGRiE2RSEg",
+            "documentTypeCode": "OAFF",
+            "birthCountry": null,
+            "issuedByCode": "6E",
+            "name": null,
+            "nationality": null,
+            "expirationDate": null,
+            "number": "NONNOMINEE",
+            "issuedDate": null,
+            "gender": 1,
+            "dateOfBirth": "2001-06-20T00:00:00",
+            "declaredGender": null,
+            "placeOfBirth": "",
+            "placeOfIssue": ""
+          }
+        ],
+        "addresses": [],
+        "weightCategory": 1,
+        "emdCoupons": []
+      }
+    },
+    "journeys": [
+      {
+        "flightType": 4,
+        "stops": 1,
+        "designator": {
+          "destination": "GOI",
+          "origin": "DEL",
+          "arrival": "2025-12-08T23:25:00",
+          "departure": "2025-12-08T14:45:00"
+        },
+        "move": null,
+        "segments": [
+          {
+            "isStandby": false,
+            "isConfirming": false,
+            "isConfirmingExternal": false,
+            "isBlocked": false,
+            "isHosted": true,
+            "isChangeOfGauge": false,
+            "designator": {
+              "destination": "BOM",
+              "origin": "DEL",
+              "arrival": "2025-12-08T17:05:00",
+              "departure": "2025-12-08T14:45:00"
+            },
+            "isSeatmapViewable": true,
+            "fares": [
+              {
+                "isGoverning": true,
+                "carrierCode": "6E",
+                "fareKey": "Mn5EMX5_NkV_RDFCQzBJUH4xMDQxfn4wfjB_flg-",
+                "classOfService": "D1",
+                "classType": null,
+                "fareApplicationType": 2,
+                "fareClassOfService": "D1",
+                "fareBasisCode": "D1BC0IP",
+                "fareSequence": 0,
+                "inboundOutBound": 0,
+                "fareStatus": 0,
+                "isAllotmentMarketFare": false,
+                "originalClassOfService": "D1",
+                "ruleNumber": "1041",
+                "productClass": "BC",
+                "ruleTariff": null,
+                "travelClassCode": "C",
+                "pricingDate": "2025-11-13T06:30:15.883",
+                "crossReferenceClassOfService": null,
+                "fareDesignator": {
+                  "fareTypeCodes": [
+                    "R"
+                  ]
+                },
+                "passengerFares": [
+                  {
+                    "serviceCharges": [
+                      {
+                        "amount": 11000.0,
+                        "code": null,
+                        "detail": null,
+                        "type": 0,
+                        "collectType": 0,
+                        "currencyCode": "INR",
+                        "foreignCurrencyCode": "INR",
+                        "foreignAmount": 11000.0,
+                        "ticketCode": null
+                      },
+                      {
+                        "amount": 50.0,
+                        "code": "PHF",
+                        "detail": "DEL-BOM",
+                        "type": 4,
+                        "collectType": 0,
+                        "currencyCode": "INR",
+                        "foreignCurrencyCode": "INR",
+                        "foreignAmount": 50.0,
+                        "ticketCode": "PHF"
+                      },
+                      {
+                        "amount": 50.0,
+                        "code": "RCF",
+                        "detail": "DEL-BOM",
+                        "type": 4,
+                        "collectType": 0,
+                        "currencyCode": "INR",
+                        "foreignCurrencyCode": "INR",
+                        "foreignAmount": 50.0,
+                        "ticketCode": "RCF"
+                      },
+                      {
+                        "amount": 236.0,
+                        "code": "ASF",
+                        "detail": "DEL-BOM",
+                        "type": 4,
+                        "collectType": 0,
+                        "currencyCode": "INR",
+                        "foreignCurrencyCode": "INR",
+                        "foreignAmount": 236.0,
+                        "ticketCode": "ASF"
+                      },
+                      {
+                        "amount": 152.0,
+                        "code": "UDF",
+                        "detail": "DEL-BOM",
+                        "type": 4,
+                        "collectType": 0,
+                        "currencyCode": "INR",
+                        "foreignCurrencyCode": "INR",
+                        "foreignAmount": 152.0,
+                        "ticketCode": "UDF"
+                      },
+                      {
+                        "amount": 3133.0,
+                        "code": "07GST",
+                        "detail": "DEL-BOM",
+                        "type": 5,
+                        "collectType": 0,
+                        "currencyCode": "INR",
+                        "foreignCurrencyCode": "INR",
+                        "foreignAmount": 3133.0,
+                        "ticketCode": "GST"
+                      },
+                      {
+                        "amount": 50.0,
+                        "code": "RCF",
+                        "detail": "BOM-GOI",
+                        "type": 4,
+                        "collectType": 0,
+                        "currencyCode": "INR",
+                        "foreignCurrencyCode": "INR",
+                        "foreignAmount": 50.0,
+                        "ticketCode": "RCF"
+                      }
+                    ],
+                    "discountCode": null,
+                    "fareDiscountCode": null,
+                    "passengerType": "ADT"
+                  }
+                ],
+                "fareLink": 0
+              }
+            ],
+            "segmentKey": "NkV_NjAyMn4gfn5ERUx_MTIvMDgvMjAyNSAxNDo0NX5CT01_MTIvMDgvMjAyNSAxNzowNX5_",
+            "identifier": {
+              "identifier": "6022",
+              "carrierCode": "6E",
+              "opSuffix": null
+            },
+            "passengerSegment": {
+              "MCFBRFQ-": {
+                "seats": [
+                  {
+                    "compartmentDesignator": "C",
+                    "penalty": 0,
+                    "unitDesignator": "3F",
+                    "seatInformation": {
+                      "deck": 1,
+                      "seatSet": 6,
+                      "propertyList": {
+                        "INFANT": "FALSE",
+                        "LEGROOM": "TRUE",
+                        "WINDOW": "TRUE",
+                        "BRDZONE": "4",
+                        "RIGHTS": "TRUE",
+                        "TCC": "C"
+                      }
+                    },
+                    "arrivalStation": "BOM",
+                    "departureStation": "DEL",
+                    "passengerKey": "MCFBRFQ-",
+                    "unitKey": "NkUhNjAyMiEgITYzOTAwODAxOTAwMDAwMDAwMCFERUwhQk9NITNGIUM-",
+                    "crossReferenceSeatingPreference": null,
+                    "isPending": false,
+                    "seatmapReference": "NkUhNjAyMiEgITYzOTAwODAxOTAwMDAwMDAwMCFERUwhQk9N"
+                  }
+                ],
+                "passengerKey": "MCFBRFQ-",
+                "activityDate": "2025-11-13T06:31:41.533Z",
+                "boardingSequence": "0",
+                "createdDate": "2025-11-13T06:31:41.533Z",
+                "liftStatus": 0,
+                "modifiedDate": "2025-11-13T06:31:41.533Z",
+                "overBookIndicator": 0,
+                "priorityDate": "2025-11-13T06:31:41.643Z",
+                "timeChanged": false,
+                "verifiedTravelDocs": null,
+                "sourcePointOfSale": {
+                  "agentCode": "WebAnonSkyplus",
+                  "domainCode": "WW2",
+                  "locationCode": "WWW",
+                  "organizationCode": "6E"
+                },
+                "pointOfSale": {
+                  "agentCode": "WebAnonSkyplus",
+                  "domainCode": "WW2",
+                  "locationCode": "WWW",
+                  "organizationCode": "6E"
+                },
+                "ssrs": [
+                  {
+                    "isConfirmed": true,
+                    "isConfirmingUnheld": false,
+                    "note": null,
+                    "ssrDuration": 2,
+                    "ssrKey": "MCFNQ0ZCUkZRLSFCVVNOITEhQk9NITZFITYzOTAwODAxOTAwMDAwMDAwMCFERUwhNjAyMiEg",
+                    "count": 1,
+                    "ssrCode": "BUSN",
+                    "feeCode": null,
+                    "inBundle": true,
+                    "passengerKey": "MCFBRFQ-",
+                    "ssrDetail": null,
+                    "ssrNumber": 1,
+                    "market": {
+                      "identifier": {
+                        "identifier": "6022",
+                        "carrierCode": "6E",
+                        "opSuffix": null
+                      },
+                      "destination": "BOM",
+                      "origin": "DEL",
+                      "departureDate": "2025-12-08T14:45:00"
+                    }
+                  },
+                  {
+                    "isConfirmed": true,
+                    "isConfirmingUnheld": false,
+                    "note": null,
+                    "ssrDuration": 2,
+                    "ssrKey": "MCFNQ0ZCUkZRLSFDUE1MITEhQk9NITZFITYzOTAwODAxOTAwMDAwMDAwMCFERUwhNjAyMiEg",
+                    "count": 1,
+                    "ssrCode": "CPML",
+                    "feeCode": "CPML",
+                    "inBundle": true,
+                    "passengerKey": "MCFBRFQ-",
+                    "ssrDetail": null,
+                    "ssrNumber": 1,
+                    "market": {
+                      "identifier": {
+                        "identifier": "6022",
+                        "carrierCode": "6E",
+                        "opSuffix": null
+                      },
+                      "destination": "BOM",
+                      "origin": "DEL",
+                      "departureDate": "2025-12-08T14:45:00"
+                    }
+                  },
+                  {
+                    "isConfirmed": true,
+                    "isConfirmingUnheld": false,
+                    "note": null,
+                    "ssrDuration": 2,
+                    "ssrKey": "MCFNQ0ZCUkZRLSFGRldEITEhQk9NITZFITYzOTAwODAxOTAwMDAwMDAwMCFERUwhNjAyMiEg",
+                    "count": 1,
+                    "ssrCode": "FFWD",
+                    "feeCode": "FFWD",
+                    "inBundle": true,
+                    "passengerKey": "MCFBRFQ-",
+                    "ssrDetail": null,
+                    "ssrNumber": 1,
+                    "market": {
+                      "identifier": {
+                        "identifier": "6022",
+                        "carrierCode": "6E",
+                        "opSuffix": null
+                      },
+                      "destination": "BOM",
+                      "origin": "DEL",
+                      "departureDate": "2025-12-08T14:45:00"
+                    }
+                  }
+                ],
+                "tickets": [],
+                "bags": [],
+                "scores": [
+                  {
+                    "guestValueCode": "DEF",
+                    "score": 0,
+                    "passengerKey": "MCFBRFQ-"
+                  }
+                ],
+                "boardingPassDetail": null,
+                "hasInfant": false,
+                "seatPreferences": {
+                  "seat": 1,
+                  "travelClass": 0,
+                  "advancedPreferences": [
+                    {
+                      "seatMapCode": "LEGROOM",
+                      "value": "TRUE",
+                      "status": 1
+                    },
+                    {
+                      "seatMapCode": "WINDOW",
+                      "value": "TRUE",
+                      "status": 1
+                    }
+                  ]
+                },
+                "bundleCode": "BUSN",
+                "verifiedTravelDocuments": null,
+                "referenceNumber": 0,
+                "baggageGroupNumber": null
+              }
+            },
+            "channelType": 6,
+            "cabinOfService": "C",
+            "externalIdentifier": null,
+            "priorityCode": null,
+            "changeReasonCode": 0,
+            "segmentType": 0,
+            "salesDate": "2025-11-13T06:31:41.533Z",
+            "international": false,
+            "flightReference": "20251208 6E6022 DELBOM",
+            "legs": [
+              {
+                "legKey": "NjM5MDA4MDE5MDAwMDAwMDAwITZFITYwMjIhICFERUwhQk9NITk0MDMyOTk-",
+                "operationsInfo": null,
+                "designator": {
+                  "destination": "BOM",
+                  "origin": "DEL",
+                  "arrival": "2025-12-08T17:05:00",
+                  "departure": "2025-12-08T14:45:00"
+                },
+                "legInfo": {
+                  "departureTimeUtc": "2025-12-08T09:15:00Z",
+                  "arrivalTimeUtc": "2025-12-08T11:35:00Z",
+                  "adjustedCapacity": 220,
+                  "arrivalTerminal": "2",
+                  "arrivalTimeVariant": 330,
+                  "backMoveDays": 0,
+                  "capacity": 220,
+                  "changeOfDirection": false,
+                  "codeShareIndicator": 0,
+                  "departureTerminal": "1",
+                  "departureTimeVariant": 330,
+                  "equipmentType": "321",
+                  "equipmentTypeSuffix": "32P",
+                  "eTicket": false,
+                  "irop": false,
+                  "lid": 220,
+                  "marketingCode": "220D",
+                  "marketingOverride": false,
+                  "operatedByText": null,
+                  "operatingCarrier": null,
+                  "operatingFlightNumber": null,
+                  "operatingOpSuffix": null,
+                  "outMoveDays": 0,
+                  "arrivalTime": "2025-12-08T17:05:00",
+                  "departureTime": "2025-12-08T14:45:00",
+                  "prbcCode": "C220",
+                  "scheduleServiceType": null,
+                  "sold": 1,
+                  "status": 0,
+                  "subjectToGovtApproval": false
+                },
+                "nests": [],
+                "ssrs": [],
+                "seatmapReference": "NkUhNjAyMiEgITYzOTAwODAxOTAwMDAwMDAwMCFERUwhQk9N",
+                "flightReference": "20251208 6E6022 DELBOM"
+              }
+            ],
+            "status": 6
+          },
+          {
+            "isStandby": false,
+            "isConfirming": false,
+            "isConfirmingExternal": false,
+            "isBlocked": false,
+            "isHosted": true,
+            "isChangeOfGauge": false,
+            "designator": {
+              "destination": "GOI",
+              "origin": "BOM",
+              "arrival": "2025-12-08T23:25:00",
+              "departure": "2025-12-08T22:15:00"
+            },
+            "isSeatmapViewable": true,
+            "fares": [
+              {
+                "isGoverning": false,
+                "carrierCode": "6E",
+                "fareKey": "MX5Sfn42RX5STElQfjIzMDF_fjB_MH5_",
+                "classOfService": "R",
+                "classType": null,
+                "fareApplicationType": 1,
+                "fareClassOfService": "R",
+                "fareBasisCode": "RLIP",
+                "fareSequence": 0,
+                "inboundOutBound": 0,
+                "fareStatus": 0,
+                "isAllotmentMarketFare": false,
+                "originalClassOfService": "R",
+                "ruleNumber": "2301",
+                "productClass": "O",
+                "ruleTariff": null,
+                "travelClassCode": "Y",
+                "pricingDate": "2025-11-13T06:30:15.883",
+                "crossReferenceClassOfService": null,
+                "fareDesignator": {
+                  "fareTypeCodes": [
+                    "R"
+                  ]
+                },
+                "passengerFares": [
+                  {
+                    "serviceCharges": [
+                      {
+                        "amount": 6253.0,
+                        "code": null,
+                        "detail": null,
+                        "type": 0,
+                        "collectType": 0,
+                        "currencyCode": "INR",
+                        "foreignCurrencyCode": "INR",
+                        "foreignAmount": 6253.0,
+                        "ticketCode": null
+                      }
+                    ],
+                    "discountCode": null,
+                    "fareDiscountCode": null,
+                    "passengerType": "ADT"
+                  }
+                ],
+                "fareLink": 0
+              }
+            ],
+            "segmentKey": "NkV_NTAyOH4gfn5CT01_MTIvMDgvMjAyNSAyMjoxNX5HT0l_MTIvMDgvMjAyNSAyMzoyNX5_",
+            "identifier": {
+              "identifier": "5028",
+              "carrierCode": "6E",
+              "opSuffix": null
+            },
+            "passengerSegment": {
+              "MCFBRFQ-": {
+                "seats": [
+                  {
+                    "compartmentDesignator": "Y",
+                    "penalty": 0,
+                    "unitDesignator": "2F",
+                    "seatInformation": {
+                      "deck": 1,
+                      "seatSet": 4,
+                      "propertyList": {
+                        "WINDOW": "TRUE",
+                        "BRDZONE": "3",
+                        "FRONTP": "TRUE",
+                        "RIGHTS": "TRUE",
+                        "TCC": "Y"
+                      }
+                    },
+                    "arrivalStation": "GOI",
+                    "departureStation": "BOM",
+                    "passengerKey": "MCFBRFQ-",
+                    "unitKey": "NkUhNTAyOCEgITYzOTAwODI4OTAwMDAwMDAwMCFCT00hR09JITJGIVk-",
+                    "crossReferenceSeatingPreference": null,
+                    "isPending": false,
+                    "seatmapReference": "NkUhNTAyOCEgITYzOTAwODI4OTAwMDAwMDAwMCFCT00hR09J"
+                  }
+                ],
+                "passengerKey": "MCFBRFQ-",
+                "activityDate": "2025-11-13T06:31:41.533Z",
+                "boardingSequence": "0",
+                "createdDate": "2025-11-13T06:31:41.533Z",
+                "liftStatus": 0,
+                "modifiedDate": "2025-11-13T06:31:41.533Z",
+                "overBookIndicator": 0,
+                "priorityDate": "2025-11-13T06:31:41.643Z",
+                "timeChanged": false,
+                "verifiedTravelDocs": null,
+                "sourcePointOfSale": {
+                  "agentCode": "WebAnonSkyplus",
+                  "domainCode": "WW2",
+                  "locationCode": "WWW",
+                  "organizationCode": "6E"
+                },
+                "pointOfSale": {
+                  "agentCode": "WebAnonSkyplus",
+                  "domainCode": "WW2",
+                  "locationCode": "WWW",
+                  "organizationCode": "6E"
+                },
+                "ssrs": [
+                  {
+                    "isConfirmed": true,
+                    "isConfirmingUnheld": false,
+                    "note": null,
+                    "ssrDuration": 2,
+                    "ssrKey": "MCFNQ0ZCUkZRLSFCVVNOITEhR09JITZFITYzOTAwODI4OTAwMDAwMDAwMCFCT00hNTAyOCEg",
+                    "count": 1,
+                    "ssrCode": "BUSN",
+                    "feeCode": null,
+                    "inBundle": true,
+                    "passengerKey": "MCFBRFQ-",
+                    "ssrDetail": null,
+                    "ssrNumber": 1,
+                    "market": {
+                      "identifier": {
+                        "identifier": "5028",
+                        "carrierCode": "6E",
+                        "opSuffix": null
+                      },
+                      "destination": "GOI",
+                      "origin": "BOM",
+                      "departureDate": "2025-12-08T22:15:00"
+                    }
+                  },
+                  {
+                    "isConfirmed": true,
+                    "isConfirmingUnheld": false,
+                    "note": null,
+                    "ssrDuration": 2,
+                    "ssrKey": "MCFNQ0ZCUkZRLSFDUE1MITEhR09JITZFITYzOTAwODI4OTAwMDAwMDAwMCFCT00hNTAyOCEg",
+                    "count": 1,
+                    "ssrCode": "CPML",
+                    "feeCode": "CPML",
+                    "inBundle": true,
+                    "passengerKey": "MCFBRFQ-",
+                    "ssrDetail": null,
+                    "ssrNumber": 1,
+                    "market": {
+                      "identifier": {
+                        "identifier": "5028",
+                        "carrierCode": "6E",
+                        "opSuffix": null
+                      },
+                      "destination": "GOI",
+                      "origin": "BOM",
+                      "departureDate": "2025-12-08T22:15:00"
+                    }
+                  },
+                  {
+                    "isConfirmed": true,
+                    "isConfirmingUnheld": false,
+                    "note": null,
+                    "ssrDuration": 2,
+                    "ssrKey": "MCFNQ0ZCUkZRLSFGRldEITEhR09JITZFITYzOTAwODI4OTAwMDAwMDAwMCFCT00hNTAyOCEg",
+                    "count": 1,
+                    "ssrCode": "FFWD",
+                    "feeCode": "FFWD",
+                    "inBundle": true,
+                    "passengerKey": "MCFBRFQ-",
+                    "ssrDetail": null,
+                    "ssrNumber": 1,
+                    "market": {
+                      "identifier": {
+                        "identifier": "5028",
+                        "carrierCode": "6E",
+                        "opSuffix": null
+                      },
+                      "destination": "GOI",
+                      "origin": "BOM",
+                      "departureDate": "2025-12-08T22:15:00"
+                    }
+                  }
+                ],
+                "tickets": [],
+                "bags": [],
+                "scores": [
+                  {
+                    "guestValueCode": "DEF",
+                    "score": 0,
+                    "passengerKey": "MCFBRFQ-"
+                  }
+                ],
+                "boardingPassDetail": null,
+                "hasInfant": false,
+                "seatPreferences": {
+                  "seat": 1,
+                  "travelClass": 0,
+                  "advancedPreferences": [
+                    {
+                      "seatMapCode": "FRONTP",
+                      "value": "TRUE",
+                      "status": 1
+                    },
+                    {
+                      "seatMapCode": "WINDOW",
+                      "value": "TRUE",
+                      "status": 1
+                    }
+                  ]
+                },
+                "bundleCode": "BUSN",
+                "verifiedTravelDocuments": null,
+                "referenceNumber": 0,
+                "baggageGroupNumber": null
+              }
+            },
+            "channelType": 6,
+            "cabinOfService": "Y",
+            "externalIdentifier": null,
+            "priorityCode": null,
+            "changeReasonCode": 0,
+            "segmentType": 0,
+            "salesDate": "2025-11-13T06:31:41.533Z",
+            "international": false,
+            "flightReference": "20251208 6E5028 BOMGOI",
+            "legs": [
+              {
+                "legKey": "NjM5MDA4Mjg5MDAwMDAwMDAwITZFITUwMjghICFCT00hR09JITk4MzI0Nzc-",
+                "operationsInfo": null,
+                "designator": {
+                  "destination": "GOI",
+                  "origin": "BOM",
+                  "arrival": "2025-12-08T23:25:00",
+                  "departure": "2025-12-08T22:15:00"
+                },
+                "legInfo": {
+                  "departureTimeUtc": "2025-12-08T16:45:00Z",
+                  "arrivalTimeUtc": "2025-12-08T17:55:00Z",
+                  "adjustedCapacity": 185,
+                  "arrivalTerminal": null,
+                  "arrivalTimeVariant": 330,
+                  "backMoveDays": 0,
+                  "capacity": 186,
+                  "changeOfDirection": false,
+                  "codeShareIndicator": 0,
+                  "departureTerminal": "1",
+                  "departureTimeVariant": 330,
+                  "equipmentType": "320",
+                  "equipmentTypeSuffix": "32S",
+                  "eTicket": false,
+                  "irop": false,
+                  "lid": 185,
+                  "marketingCode": null,
+                  "marketingOverride": false,
+                  "operatedByText": null,
+                  "operatingCarrier": null,
+                  "operatingFlightNumber": null,
+                  "operatingOpSuffix": null,
+                  "outMoveDays": 0,
+                  "arrivalTime": "2025-12-08T23:25:00",
+                  "departureTime": "2025-12-08T22:15:00",
+                  "prbcCode": "Y186",
+                  "scheduleServiceType": null,
+                  "sold": 1,
+                  "status": 0,
+                  "subjectToGovtApproval": false
+                },
+                "nests": [],
+                "ssrs": [],
+                "seatmapReference": "NkUhNTAyOCEgITYzOTAwODI4OTAwMDAwMDAwMCFCT00hR09J",
+                "flightReference": "20251208 6E5028 BOMGOI"
+              }
+            ],
+            "status": 6
+          }
+        ],
+        "journeyKey": "NkV_NjAyMn4gfn5ERUx_MTIvMDgvMjAyNSAxNDo0NX5CT01_MTIvMDgvMjAyNSAxNzowNX5_XjZFfjUwMjh_IH5_Qk9NfjEyLzA4LzIwMjUgMjI6MTV_R09JfjEyLzA4LzIwMjUgMjM6MjV_fg--",
+        "notForGeneralUser": false
+      }
+    ],
+    "comments": [
+      {
+        "type": 0,
+        "text": "Hold TxnId : JFTWEFADC251113063108",
+        "createdDate": "2025-11-13T06:31:41.533Z",
+        "pointOfSale": {
+          "agentCode": "WebAnonSkyplus",
+          "domainCode": "WW2",
+          "locationCode": "WWW",
+          "organizationCode": "6E"
+        },
+        "commentKey": "MTY5NzIzODE-"
+      },
+      {
+        "type": 0,
+        "text": "Advised of Fare Rule",
+        "createdDate": "2025-11-13T06:31:41.533Z",
+        "pointOfSale": {
+          "agentCode": "WebAnonSkyplus",
+          "domainCode": "WW2",
+          "locationCode": "WWW",
+          "organizationCode": "6E"
+        },
+        "commentKey": "MTY5NzIzODI-"
+      },
+      {
+        "type": 0,
+        "text": "PaymentType-NB, Amount-20924, Currency-INR",
+        "createdDate": "2025-11-13T06:32:26.61Z",
+        "pointOfSale": {
+          "agentCode": "WebAnonSkyplus",
+          "domainCode": "WW2",
+          "locationCode": "WWW",
+          "organizationCode": "6E"
+        },
+        "commentKey": "MTY5NzIzODc-"
+      },
+      {
+        "type": 0,
+        "text": "pointOfSale: Web",
+        "createdDate": "2025-11-13T06:32:26.61Z",
+        "pointOfSale": {
+          "agentCode": "WebAnonSkyplus",
+          "domainCode": "WW2",
+          "locationCode": "WWW",
+          "organizationCode": "6E"
+        },
+        "commentKey": "MTY5NzIzODg-"
+      },
+      {
+        "type": 0,
+        "text": "Msg",
+        "createdDate": "2025-11-13T06:32:26.61Z",
+        "pointOfSale": {
+          "agentCode": "WebAnonSkyplus",
+          "domainCode": "WW2",
+          "locationCode": "WWW",
+          "organizationCode": "6E"
+        },
+        "commentKey": "MTY5NzIzODk-"
+      },
+      {
+        "type": 0,
+        "text": "Skyplus New Payment",
+        "createdDate": "2025-11-13T06:32:26.61Z",
+        "pointOfSale": {
+          "agentCode": "WebAnonSkyplus",
+          "domainCode": "WW2",
+          "locationCode": "WWW",
+          "organizationCode": "6E"
+        },
+        "commentKey": "MTY5NzIzOTA-"
+      }
+    ],
+    "queues": [],
+    "history": [],
+    "payments": [
+      {
+        "paymentKey": "NTY3OTQ3OTkzITEhQVYhNDQ4NzgxMTI0",
+        "code": "AV",
+        "approvalDate": "2025-11-13T06:32:26.64Z",
+        "details": {
+          "accountNumberId": 0,
+          "parentPaymentId": null,
+          "accountName": null,
+          "accountNumber": null,
+          "expirationDate": null,
+          "text": null,
+          "installments": 0,
+          "binRange": 0,
+          "fields": {
+            "OrderId": "JFTWEFADC251113063108",
+            "ReferenceNo": "6E314013602986"
+          }
+        },
+        "amounts": {
+          "amount": 20924.0,
+          "currencyCode": "INR",
+          "collected": 20924.0,
+          "collectedCurrencyCode": "INR",
+          "quoted": 20924.0,
+          "quotedCurrencyCode": "INR"
+        },
+        "authorizationCode": null,
+        "authorizationStatus": 4,
+        "fundedDate": "1800-01-01T00:00:00Z",
+        "transactionCode": null,
+        "dcc": null,
+        "threeDSecure": null,
+        "attachments": [],
+        "createdDate": "2025-11-13T06:32:26.61Z",
+        "modifiedDate": "2025-11-13T06:32:26.61Z",
+        "type": 1,
+        "status": 3,
+        "transferred": false,
+        "channelType": 6,
+        "pointOfSale": {
+          "agentCode": "WebAnonSkyplus",
+          "domainCode": "WW2",
+          "locationCode": "WWW",
+          "organizationCode": "6E"
+        },
+        "sourcePointOfSale": {
+          "agentCode": "WebAnonSkyplus",
+          "domainCode": "WW2",
+          "locationCode": "WWW",
+          "organizationCode": "6E"
+        },
+        "deposit": false,
+        "accountId": 0,
+        "voucher": null,
+        "addedToState": true,
+        "createdAgentId": 16697399,
+        "modifiedAgentId": 16697399,
+        "reference": 567947993,
+        "passengerVoucher": null
+      }
+    ],
+    "addOns": {},
+    "orders": []
+  }
+}
